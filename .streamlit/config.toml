@@ -1,0 +1,12 @@
+# DesignCheck visual identity — clean LIGHT palette, same teal/cyan accent.
+# Presentation only; changes no computed number.
+[theme]
+base = "light"
+primaryColor = "#0d9488"            # teal accent (buttons, sliders, focus) — readable on light
+backgroundColor = "#ffffff"         # clean white background
+secondaryBackgroundColor = "#f1f5f9"  # cards, sidebar, tables
+textColor = "#0f172a"               # slate-900 text
+font = "sans serif"
+
+[server]
+maxUploadSize = 400

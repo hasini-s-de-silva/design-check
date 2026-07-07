@@ -1,0 +1,10 @@
+streamlit>=1.30
+numpy>=1.24
+pandas>=2.0
+
+# Optional: in-app 3D overlay (design vs. refold). Without it, DesignCheck
+# still exports a superposed PDB you can open in PyMOL / ChimeraX / Mol*.
+# py3Dmol>=2.0
+
+# Testing (optional):
+pytest>=7.0
